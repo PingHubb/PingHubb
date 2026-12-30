@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f9fc">
+  <title>Lam Chun Ping — Robotics &amp; Tactile Sensing</title>
+  <meta name="description" content="I’m Ping, a robotics PhD researcher at The Chinese University of Hong Kong. Explore how I build tactile sensors and teach robots to respond to touch.">
+  <meta name="author" content="Lam Chun Ping">
+  <link rel="canonical" href="https://pinghubb.github.io/PingHubb/">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Lam Chun Ping — Robotics &amp; Tactile Sensing">
+  <meta property="og:description" content="How can a robot understand a touch? Explore my research and try the PingLab Sensor Viewer.">
+  <meta property="og:url" content="https://pinghubb.github.io/PingHubb/">
+  <meta property="og:image" content="https://pinghubb.github.io/PingHubb/assets/preview.png">
+  <meta property="og:image:alt" content="A robotic fingertip touching a blue field of sensors beside Lam Chun Ping’s name.">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="./assets/fonts/geist.woff2">
+  <link rel="preload" as="image" href="./assets/hand.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Lam Chun Ping",
+    "alternateName": ["Chun Ping Lam", "PingHubb", "Ping"],
+    "url": "https://pinghubb.github.io/PingHubb/",
+    "sameAs": ["https://github.com/PingHubb"],
+    "jobTitle": "PhD Researcher",
+    "affiliation": {"@type": "CollegeOrUniversity", "name": "The Chinese University of Hong Kong"},
+    "knowsAbout": ["Robotics", "Tactile sensing", "Capacitive sensors", "ROS 2"]
+  }
+  </script>
+  <script>
+    try {
+      const mode = localStorage.getItem('ping-theme')
+      if (mode === 'dark') document.documentElement.dataset.theme = mode
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <noscript>
+    <style>
+      .contact::before {
+        content: "";
+        position: absolute;
+        inset: 12.5% auto auto -61.4%;
+        width: 152.3%;
+        aspect-ratio: 1008 / 711;
+        background: url("./assets/surface.webp") center / 100% 100% no-repeat;
+        mask-image: linear-gradient(90deg, transparent, black 30%);
+      }
+      .hit-zone { display: none }
+      @media (max-width: 760px) { html:root { scroll-padding-top: 120px } }
+    </style>
+  </noscript>
+  <script src="./site.js" defer></script>
+  <script src="./surface.js" defer></script>
+  <script src="./research.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round">
+      <path d="M4 29v-9A16 16 0 1 1 20 36"/><path d="M9.5 34V20A10.5 10.5 0 1 1 20 30.5"/><path d="M15 36V20a5 5 0 1 1 5 5"/>
+      <circle cx="20" cy="20" r="1.45" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M10.226 17.284c-2.965-.36-5.054-2.493-5.054-5.256 0-1.123.404-2.336 1.078-3.144-.292-.741-.247-2.314.09-2.965.898-.112 2.111.36 2.83 1.01.853-.269 1.752-.404 2.853-.404 1.1 0 1.999.135 2.807.382.696-.629 1.932-1.1 2.83-.988.315.606.36 2.179.067 2.942.72.854 1.101 2 1.101 3.167 0 2.763-2.089 4.852-5.098 5.234.763.494 1.28 1.572 1.28 2.807v2.336c0 .674.561 1.056 1.235.786 4.066-1.55 7.255-5.615 7.255-10.646C23.5 6.188 18.334 1 11.978 1 5.62 1 .5 6.188.5 12.545c0 4.986 3.167 9.12 7.435 10.669.606.225 1.19-.18 1.19-.786V20.63a2.9 2.9 0 0 1-1.078.224c-1.483 0-2.359-.808-2.987-2.313-.247-.607-.517-.966-1.034-1.033-.27-.023-.359-.135-.359-.27 0-.27.45-.471.898-.471.652 0 1.213.404 1.797 1.235.45.651.921.943 1.483.943.561 0 .92-.202 1.437-.719.382-.381.674-.718.944-.943"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9.15 9.15 0 0 1 11 3 9.1 9.1 0 1 0 21 13Z"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v2.5M12 20.5V23M1 12h2.5m17 0H23M4.2 4.2 6 6m12 12 1.8 1.8m0-15.6L18 6M6 18l-1.8 1.8"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.25" ry="9.5"/><path d="M2.5 12h19"/></symbol>
+    <symbol id="pointer" viewBox="0 0 24 24"><path d="m8 13-2-2c-2-2-4 .1-2.5 2L9 20a4 4 0 0 0 3 1.5h4a4 4 0 0 0 4-4v-6a1.5 1.5 0 0 0-3-0.5V9.5a1.5 1.5 0 0 0-3 0v-1a1.5 1.5 0 0 0-3 0v-4a1.5 1.5 0 0 0-3 0Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 5v14m7-14v14" stroke-width="3"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8Z" fill="currentColor"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-zh="跳到主要內容">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap bar">
+      <a href="#home" class="brand" aria-label="PingHubb" translate="no"><svg aria-hidden="true"><use href="#mark"/></svg>PingHubb</a>
+      <nav id="navigation" aria-label="Main" data-label-zh="主選單">
+        <a href="#home" aria-current="location" data-zh="首頁">Home</a>
+        <a href="#research" data-zh="研究">Research</a>
+        <a href="#pinglab">PingLab</a>
+        <a href="#about" data-zh="關於我">About</a>
+      </nav>
+      <div class="tools">
+        <button type="button" class="language js-control" aria-label="切換至繁體中文">
+          <span lang="en">EN</span><span class="slash" aria-hidden="true">/</span><span lang="zh-Hant">繁</span>
+        </button>
+        <div class="divider js-control"></div>
+        <button type="button" class="theme icon-button js-control" aria-label="Use dark theme"><svg aria-hidden="true"><use href="#moon"/></svg></button>
+        <button type="button" class="mobile-toggle icon-button" aria-controls="navigation" aria-label="Open menu" aria-expanded="false"><svg aria-hidden="true"><use href="#menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="name">
+      <div class="wrap hero-content">
+        <div class="intro">
+          <p class="kicker"><span class="status"></span><span data-zh="機械人學博士研究生 · 香港中文大學">Robotics PhD Researcher · CUHK</span></p>
+          <h1 id="name" translate="no"><span>Lam Chun</span> <span>Ping<span class="period">.</span></span></h1>
+          <p class="lead" data-zh="我為機械人研發觸覺感應器，&#10;讓它們感知並回應人的觸碰。">I build tactile sensors and teach robots to understand human touch.</p>
+          <div class="actions">
+            <a href="#research" class="button primary"><span data-zh="探索我的研究">Explore research</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+            <a href="https://github.com/PingHubb" rel="me" class="button secondary"><svg class="gh" aria-hidden="true"><use href="#github"/></svg>GitHub<svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="instrument">
+        <div class="blue-haze"></div>
+        <canvas id="field" aria-hidden="true"></canvas>
+        <div class="contact" aria-hidden="true">
+          <span class="halo"></span>
+          <img src="./assets/hand.webp" alt="" fetchpriority="high" width="1536" height="1024" draggable="false">
+        </div>
+        <div class="hit-zone">
+          <button class="field-button js-control" type="button" aria-describedby="gesture-help" aria-label="Press the simulated tactile surface" data-label-zh="按壓模擬觸覺表面"></button>
+          <span class="sr-only" id="gesture-help" data-zh="按一下或拖曳以產生波紋。也可以按空白鍵或方向鍵。">Press or drag to create ripples. You can also press Space or use the arrow keys.</span>
+        </div>
+      </div>
+      <div class="wrap instrument-bar">
+        <div class="location"><svg aria-hidden="true"><use href="#globe"/></svg><span data-zh="香港">Hong Kong</span><span class="short-rule"></span><time class="clock">UTC+8</time></div>
+        <div class="motion-tools js-control">
+          <button type="button" class="try-touch"><svg aria-hidden="true"><use href="#pointer"/></svg><span data-zh="按住並拖曳試試">Press &amp; drag to interact</span></button>
+          <button type="button" class="pause icon-button" aria-label="Pause animation"><svg aria-hidden="true"><use href="#pause"/></svg></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="research section" id="research" aria-labelledby="research-title">
+      <div class="wrap">
+        <p class="section-label" data-reveal><span aria-hidden="true">01</span><span data-zh="研究">Research</span></p>
+        <h2 id="research-title" data-reveal><span data-zh="從觸碰到動作">From touch to motion</span><span class="period">.</span></h2>
+        <div class="study" data-reveal>
+          <figure class="diagram">
+            <span class="simulated" data-zh="模擬示意圖">Simulation</span>
+            <canvas id="model" aria-hidden="true"></canvas>
+            <figcaption id="figcaption">
+              <span class="figure-no">FIG. 01</span>
+              <span aria-live="polite" id="figure-name" data-zh="編織式觸覺皮膚">Woven tactile skin</span>
+              <button class="next icon-button" type="button" aria-label="Next diagram" data-label-zh="下一幅示意圖"><svg aria-hidden="true"><use href="#down"/></svg></button>
+            </figcaption>
+          </figure>
+          <div class="steps">
+            <p class="question" data-zh="輕按機械臂，能否像牽着別人的手一樣，引導它移動？">What if you could guide a robot arm with a gentle nudge?</p>
+            <details open name="research" data-figure="Woven tactile skin" data-figure-zh="編織式觸覺皮膚">
+              <summary><span class="step-no">01</span><span data-zh="感知接觸">Sense the touch</span><svg aria-hidden="true"><use href="#plus"/></svg></summary>
+              <p data-zh="我在機械臂的腕部包上一層柔軟的編織皮膚。當手指按下時，附近感應點儲存電荷的能力（電容）會改變，從而顯示接觸的位置。">I wrap a robot’s wrist in a flexible, woven skin. A finger pressing the fabric changes how much electric charge nearby sensors can store. This change in capacitance tells me where contact occurred.</p>
+            </details>
+            <details name="research" data-figure="Contact map" data-figure-zh="接觸分佈圖">
+              <summary><span class="step-no">02</span><span data-zh="讀懂訊號">Read the pattern</span><svg aria-hidden="true"><use href="#plus"/></svg></summary>
+              <p data-zh="每個感應點就像相機的一個像素。把訊號繪成一連串分佈圖，就能看出接觸的位置、移動方向，以及手指何時離開。">Each sensing point acts like a pixel in a camera. By plotting a sequence of touch maps, I can see where contact starts, how it moves and when a finger lifts away.</p>
+            </details>
+            <details name="research" data-figure="Guided robot motion" data-figure-zh="引導機械臂移動">
+              <summary><span class="step-no">03</span><span data-zh="引導機械臂">Guide the robot</span><svg aria-hidden="true"><use href="#plus"/></svg></summary>
+              <p data-zh="我研究如何將觸碰的模式轉換成機械臂的平移或旋轉指令。難處在於辨別哪些觸碰是有意的，哪些只是無意間碰到機械臂。">I study how to translate these patterns into commands to move or rotate a robot arm. A key challenge is telling an intentional gesture from an accidental brush against the skin.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="project section" id="pinglab" aria-labelledby="project-title">
+      <div class="wrap feature">
+        <div class="project-copy" data-reveal>
+          <p class="section-label"><span aria-hidden="true">02</span><span data-zh="開源項目">Open source</span></p>
+          <h2 id="project-title">PingLab<br><span data-zh="感應器檢視器">Sensor Viewer</span><span class="period">.</span></h2>
+          <p class="body-copy" data-zh="我想直接在瀏覽器中看見感應器讀到的訊號，因此開發了 PingLab。你可以旋轉三維觸覺分佈圖，選擇一個感應點，追蹤它的訊號如何隨時間變化。">I built PingLab to see what a tactile sensor is picking up, right in a browser. Rotate a 3D map, pick a single sensing point and follow its signal over time.</p>
+          <p class="tip" data-zh="沒有感應器？打開檢視器，選擇「Try demo」即可試用模擬數據。">No sensor handy? Choose “Try demo” in the viewer to explore simulated data.</p>
+          <div class="actions">
+            <a class="button primary" href="https://pinghubb.github.io/pinglab-sensor-viewer/"><span data-zh="打開檢視器">Open viewer</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="text-link" href="https://github.com/PingHubb/pinglab-sensor-viewer"><svg class="gh" aria-hidden="true"><use href="#github"/></svg><span data-zh="原始碼">Source code</span><svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
+          </div>
+        </div>
+        <a class="viewer" data-reveal href="https://pinghubb.github.io/pinglab-sensor-viewer/" aria-label="Open PingLab Sensor Viewer" data-label-zh="打開 PingLab 感應器檢視器">
+          <img src="./assets/pinglab.webp" loading="lazy" alt="PingLab running a 20 by 20 simulated sensor grid with a 3D signal map" width="1512" height="986" data-alt-zh="PingLab 的模擬三維訊號分佈圖，採用 20 乘 20 的感應點陣列">
+        </a>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap bio">
+        <div class="bio-copy" data-reveal>
+          <p class="section-label"><span aria-hidden="true">03</span><span data-zh="關於我">About me</span></p>
+          <h2 id="about-title"><span data-zh="你好，我是 Ping">Hi, I’m Ping</span><span class="period">.</span></h2>
+          <p class="body-copy" data-zh="我在香港中文大學攻讀博士學位，並與博智感知交互研究中心（CPII）一起研究人與機械人如何透過觸覺溝通。">I’m Lam Chun Ping, a PhD researcher at The Chinese University of Hong Kong. I work with the Centre for Perceptual and Interactive Intelligence (CPII) on how people communicate with robots through touch.</p>
+          <p class="body-copy" data-zh="我喜歡在硬件與軟件之間來回探索。有時我會檢查織物上的單一感應點，有時則用 Python 和 ROS 2 研究機械臂如何回應整個手勢。">I like moving between hardware and software. One day I’m checking a single sensing point on a piece of fabric. The next, I’m using Python and ROS 2 to study how a robot responds to a whole gesture.</p>
+          <a class="text-link accent" href="https://github.com/PingHubb" rel="me"><span data-zh="在 GitHub 找我">Find me on GitHub</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+        </div>
+        <figure class="harbour" data-reveal>
+          <img src="./assets/hong-kong.webp" width="1536" height="1024" loading="lazy" alt="Illustration of Hong Kong’s skyline and a ferry crossing Victoria Harbour" data-alt-zh="香港天際線與橫渡維多利亞港的渡輪插畫">
+          <figcaption><svg aria-hidden="true"><use href="#globe"/></svg><span data-zh="香港">Hong Kong</span><span class="short-rule"></span><span>22°19′ N &nbsp;114°10′ E</span></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap foot">
+      <div><svg aria-hidden="true"><use href="#mark"/></svg><span>© <span id="year">2026</span> Lam Chun Ping</span></div>
+      <a class="top-link" href="#home"><span data-zh="回到頁首">Back to top</span><svg aria-hidden="true"><use href="#down"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

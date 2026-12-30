@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pinghubb.github.io/PingHubb/sitemap.xml
