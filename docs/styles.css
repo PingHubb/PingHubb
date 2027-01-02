@@ -218,7 +218,12 @@ summary svg { margin-left: auto; transition: transform .3s var(--ease) }
 details[open] :is(summary, .step-no) { color: var(--blue) }
 details[open] summary svg { transform: rotate(45deg) scale(.7) }
 .steps details p { color: var(--text); margin: -5px 16px 25px 35px; font-size: 1.06rem; line-height: 1.65; letter-spacing: -.014em; animation: enter .42s var(--ease) both }
-.feature { grid-template-columns: 1fr 1.38fr; gap: 6% }
+.feature { grid-template-columns: 1fr 1.38fr; gap: 6%; scroll-margin-top: calc(var(--bar) + 32px) }
+.feature + .feature {
+  margin-top: clamp(64px, 7vw, 112px);
+  padding-top: clamp(64px, 7vw, 112px);
+  border-top: 1px solid var(--light-rule);
+}
 .project-copy h2 { font-size: min(4.52vw, 4.85rem) }
 .body-copy { font-size: clamp(1.08rem, 1.3vw,1.32rem); line-height: 1.68; margin-top: 28px; color: var(--text); letter-spacing: -.018em; text-wrap: pretty }
 .body-copy + .body-copy { margin-top: 17px }
@@ -353,6 +358,7 @@ footer { background: var(--panel) }
   .section-label { margin-bottom: 20px; font-size: .72rem }
   h2, .project-copy h2 { font-size: clamp(min(2.7rem,14vw),9.3vw,4rem) }
   .study, .feature, .bio { display: flex; flex-direction: column; gap: 32px; align-items: stretch }
+  .feature + .feature { margin-top: 52px; padding-top: 52px }
   .study { margin-top: 30px }
   .diagram { position: relative; top: auto; width: 100%; padding: 0 18px }
   .diagram figcaption { padding: 8px 0; gap: .5em 1em }

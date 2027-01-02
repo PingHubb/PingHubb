@@ -85,7 +85,7 @@
       <nav id="navigation" aria-label="Main" data-label-zh="主選單">
         <a href="#home" aria-current="location" data-zh="首頁">Home</a>
         <a href="#research" data-zh="研究">Research</a>
-        <a href="#pinglab">PingLab</a>
+        <a href="#projects" data-zh="項目">Projects</a>
         <a href="#about" data-zh="關於我">About</a>
       </nav>
       <div class="tools">
@@ -166,21 +166,39 @@
       </div>
     </section>
 
-    <section class="project section" id="pinglab" aria-labelledby="project-title">
-      <div class="wrap feature">
-        <div class="project-copy" data-reveal>
-          <p class="section-label"><span aria-hidden="true">02</span><span data-zh="開源項目">Open source</span></p>
-          <h2 id="project-title">PingLab<br><span data-zh="感應器檢視器">Sensor Viewer</span><span class="period">.</span></h2>
-          <p class="body-copy" data-zh="我想直接在瀏覽器中看見感應器讀到的訊號，因此開發了 PingLab。你可以旋轉三維觸覺分佈圖，選擇一個感應點，追蹤它的訊號如何隨時間變化。">I built PingLab to see what a tactile sensor is picking up, right in a browser. Rotate a 3D map, pick a single sensing point and follow its signal over time.</p>
-          <p class="tip" data-zh="沒有感應器？打開檢視器，選擇「Try demo」即可試用模擬數據。">No sensor handy? Choose “Try demo” in the viewer to explore simulated data.</p>
-          <div class="actions">
-            <a class="button primary" href="https://pinghubb.github.io/pinglab-sensor-viewer/"><span data-zh="打開檢視器">Open viewer</span><svg aria-hidden="true"><use href="#external"/></svg></a>
-            <a class="text-link" href="https://github.com/PingHubb/pinglab-sensor-viewer"><svg class="gh" aria-hidden="true"><use href="#github"/></svg><span data-zh="原始碼">Source code</span><svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
+    <section class="project section" id="projects" aria-labelledby="project-title">
+      <div class="wrap">
+        <div class="feature" id="pinglab">
+          <div class="project-copy" data-reveal>
+            <p class="section-label"><span aria-hidden="true">02</span><span data-zh="開源項目">Open source</span></p>
+            <h2 id="project-title">PingLab<br><span data-zh="感應器檢視器">Sensor Viewer</span><span class="period">.</span></h2>
+            <p class="body-copy" data-zh="我想直接在瀏覽器中看見感應器讀到的訊號，因此開發了 PingLab。你可以旋轉三維觸覺分佈圖，選擇一個感應點，追蹤它的訊號如何隨時間變化。">I built PingLab to see what a tactile sensor is picking up, right in a browser. Rotate a 3D map, pick a single sensing point and follow its signal over time.</p>
+            <p class="tip" data-zh="沒有感應器？打開檢視器，選擇「Try demo」即可試用模擬數據。">No sensor handy? Choose “Try demo” in the viewer to explore simulated data.</p>
+            <div class="actions">
+              <a class="button primary" href="https://pinghubb.github.io/pinglab-sensor-viewer/"><span data-zh="打開檢視器">Open viewer</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="text-link" href="https://github.com/PingHubb/pinglab-sensor-viewer"><svg class="gh" aria-hidden="true"><use href="#github"/></svg><span data-zh="原始碼">Source code</span><svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
           </div>
+          <a class="viewer" data-reveal href="https://pinghubb.github.io/pinglab-sensor-viewer/" aria-label="Open PingLab Sensor Viewer" data-label-zh="打開 PingLab 感應器檢視器">
+            <img src="./assets/pinglab.webp" loading="lazy" alt="PingLab running a 20 by 20 simulated sensor grid with a 3D signal map" width="1512" height="986" data-alt-zh="PingLab 的模擬三維訊號分佈圖，採用 20 乘 20 的感應點陣列">
+          </a>
         </div>
-        <a class="viewer" data-reveal href="https://pinghubb.github.io/pinglab-sensor-viewer/" aria-label="Open PingLab Sensor Viewer" data-label-zh="打開 PingLab 感應器檢視器">
-          <img src="./assets/pinglab.webp" loading="lazy" alt="PingLab running a 20 by 20 simulated sensor grid with a 3D signal map" width="1512" height="986" data-alt-zh="PingLab 的模擬三維訊號分佈圖，採用 20 乘 20 的感應點陣列">
-        </a>
+
+        <div class="feature" id="mario-kart-rl">
+          <div class="project-copy" data-reveal>
+            <p class="section-label"><span aria-hidden="true">RL</span><span data-zh="強化學習互動圖解">Interactive guide</span></p>
+            <h2>Mario Kart RL<br><span data-zh="3D 互動影院">3D Cinema</span><span class="period">.</span></h2>
+            <p class="body-copy" data-zh="用 8 關 3D 互動動畫拆解 Mario Kart: Super Circuit 視覺強化學習模型。直接點選真實 GBA 賽道像素、在 12 通道卷積隧道中逐層開關濾鏡，並親手比較 11 個按掣動作的實際結果。">An interactive 8-stage 3D walkthrough of a vision-based reinforcement learning agent for Mario Kart: Super Circuit. Inspect real GBA frames split into RGB planes, toggle channels in a 12-channel convolution tunnel and replay all 11 driving actions.</p>
+            <p class="tip" data-zh="內嵌超過 270 張 mGBA 實拍畫面，支援三條 150cc 賽道，在瀏覽器即可互動。">Built with 270+ real mGBA frames across three 150cc tracks — runs directly in your browser.</p>
+            <div class="actions">
+              <a class="button primary" href="https://pinghubb.github.io/mario-kart-gba-rl/"><span data-zh="打開互動影院">Open 3D guide</span><svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="text-link" href="https://github.com/PingHubb/mario-kart-gba-rl"><svg class="gh" aria-hidden="true"><use href="#github"/></svg><span data-zh="原始碼">Source code</span><svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+          </div>
+          <a class="viewer" data-reveal href="https://pinghubb.github.io/mario-kart-gba-rl/" aria-label="Open Mario Kart RL 3D Interactive Cinema" data-label-zh="打開 Mario Kart RL 3D 互動影院">
+            <img src="./assets/mario-kart-rl.webp" loading="lazy" alt="Mario Kart RL 3D Interactive Cinema splitting a real GBA Peach Circuit frame into red, green and blue planes" width="1512" height="986" data-alt-zh="Mario Kart RL 3D 互動影院，顯示真實 GBA 碧姬公主賽道畫面拆成紅、綠、藍三層">
+          </a>
+        </div>
       </div>
     </section>
 
