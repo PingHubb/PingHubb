@@ -17,4 +17,4 @@ I built [PingLab](https://github.com/PingHubb/pinglab-sensor-viewer) to see how 
 
 **[Open the viewer](https://pinghubb.github.io/pinglab-sensor-viewer/)** · [Browse the code](https://github.com/PingHubb/pinglab-sensor-viewer)
 
-*Side note: I also made an [interactive 3D guide](https://pinghubb.github.io/PingHubb/mario-kart-rl/) exploring how an RL agent plays Mario Kart on GBA.*
+*I have also explored reinforcement learning for gaming — [interactive guide](https://pinghubb.github.io/PingHubb/mario-kart-rl/).*
