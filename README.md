@@ -17,8 +17,4 @@ I built [PingLab](https://github.com/PingHubb/pinglab-sensor-viewer) to see how 
 
 **[Open the viewer](https://pinghubb.github.io/pinglab-sensor-viewer/)** · [Browse the code](https://github.com/PingHubb/pinglab-sensor-viewer)
 
-### Mario Kart GBA RL — 3D Interactive Cinema
-
-I built an [8-stage 3D interactive guide](https://pinghubb.github.io/mario-kart-gba-rl/) to visualize how a vision-based reinforcement learning agent plays *Mario Kart: Super Circuit* on GBA. Inspect real mGBA frames split into RGB layers, toggle channels in a 12-channel convolution tunnel, and replay all 11 driving actions in the browser.
-
-**[Open the 3D guide](https://pinghubb.github.io/mario-kart-gba-rl/)** · [Browse the code](https://github.com/PingHubb/mario-kart-gba-rl)
+*Side note: I also made an [interactive 3D guide](https://pinghubb.github.io/PingHubb/mario-kart-rl/) exploring how an RL agent plays Mario Kart on GBA.*

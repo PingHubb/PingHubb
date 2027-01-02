@@ -85,7 +85,7 @@
       <nav id="navigation" aria-label="Main" data-label-zh="主選單">
         <a href="#home" aria-current="location" data-zh="首頁">Home</a>
         <a href="#research" data-zh="研究">Research</a>
-        <a href="#projects" data-zh="項目">Projects</a>
+        <a href="#pinglab">PingLab</a>
         <a href="#about" data-zh="關於我">About</a>
       </nav>
       <div class="tools">
@@ -166,9 +166,9 @@
       </div>
     </section>
 
-    <section class="project section" id="projects" aria-labelledby="project-title">
+    <section class="project section" id="pinglab" aria-labelledby="project-title">
       <div class="wrap">
-        <div class="feature" id="pinglab">
+        <div class="feature">
           <div class="project-copy" data-reveal>
             <p class="section-label"><span aria-hidden="true">02</span><span data-zh="開源項目">Open source</span></p>
             <h2 id="project-title">PingLab<br><span data-zh="感應器檢視器">Sensor Viewer</span><span class="period">.</span></h2>
@@ -183,21 +183,9 @@
             <img src="./assets/pinglab.webp" loading="lazy" alt="PingLab running a 20 by 20 simulated sensor grid with a 3D signal map" width="1512" height="986" data-alt-zh="PingLab 的模擬三維訊號分佈圖，採用 20 乘 20 的感應點陣列">
           </a>
         </div>
-
-        <div class="feature" id="mario-kart-rl">
-          <div class="project-copy" data-reveal>
-            <p class="section-label"><span aria-hidden="true">RL</span><span data-zh="強化學習互動圖解">Interactive guide</span></p>
-            <h2>Mario Kart RL<br><span data-zh="3D 互動影院">3D Cinema</span><span class="period">.</span></h2>
-            <p class="body-copy" data-zh="用 8 關 3D 互動動畫拆解 Mario Kart: Super Circuit 視覺強化學習模型。直接點選真實 GBA 賽道像素、在 12 通道卷積隧道中逐層開關濾鏡，並親手比較 11 個按掣動作的實際結果。">An interactive 8-stage 3D walkthrough of a vision-based reinforcement learning agent for Mario Kart: Super Circuit. Inspect real GBA frames split into RGB planes, toggle channels in a 12-channel convolution tunnel and replay all 11 driving actions.</p>
-            <p class="tip" data-zh="內嵌超過 270 張 mGBA 實拍畫面，支援三條 150cc 賽道，在瀏覽器即可互動。">Built with 270+ real mGBA frames across three 150cc tracks — runs directly in your browser.</p>
-            <div class="actions">
-              <a class="button primary" href="https://pinghubb.github.io/mario-kart-gba-rl/"><span data-zh="打開互動影院">Open 3D guide</span><svg aria-hidden="true"><use href="#external"/></svg></a>
-              <a class="text-link" href="https://github.com/PingHubb/mario-kart-gba-rl"><svg class="gh" aria-hidden="true"><use href="#github"/></svg><span data-zh="原始碼">Source code</span><svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
-            </div>
-          </div>
-          <a class="viewer" data-reveal href="https://pinghubb.github.io/mario-kart-gba-rl/" aria-label="Open Mario Kart RL 3D Interactive Cinema" data-label-zh="打開 Mario Kart RL 3D 互動影院">
-            <img src="./assets/mario-kart-rl.webp" loading="lazy" alt="Mario Kart RL 3D Interactive Cinema splitting a real GBA Peach Circuit frame into red, green and blue planes" width="1512" height="986" data-alt-zh="Mario Kart RL 3D 互動影院，顯示真實 GBA 碧姬公主賽道畫面拆成紅、綠、藍三層">
-          </a>
+        <div class="side-note" data-reveal>
+          <p data-zh="另外我也做了一個互動 3D 圖解，示範強化學習模型如何玩 GBA 版 Mario Kart。">I also made an interactive 3D guide exploring how a reinforcement learning agent plays Mario Kart on GBA.</p>
+          <a class="text-link accent" href="./mario-kart-rl/"><span data-zh="打開互動圖解">Open guide</span><svg class="out" aria-hidden="true"><use href="#external"/></svg></a>
         </div>
       </div>
     </section>
